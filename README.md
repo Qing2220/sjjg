@@ -3,7 +3,7 @@
 数据结构课程作业（C 语言实现）：
 
 1. **线性表 - 模仿QQ音乐播放器**
-2. **树 - 模仿抖音评论系统**
+2. **作业2-树结构应用**（模仿抖音评论系统）
 
 ## 目录说明
 
@@ -14,8 +14,8 @@
 ├── run_demo.bat                   # 一键运行演示
 └── .gitignore                     # 忽略编译产物
 
-树 - 模仿抖音评论系统/
-├── 树 - 模仿抖音评论系统.c        # 主程序（多叉树评论 + 楼中楼）
+作业2-树结构应用/
+├── 作业2-树结构应用.c             # 主程序（多叉树评论 + 楼中楼）
 ├── build.bat                      # 一键编译（MinGW-w64 / gcc）
 ├── run_demo.bat                   # 一键运行演示
 └── .gitignore                     # 忽略编译产物
@@ -68,7 +68,7 @@ gcc -Wall -Wextra -std=c99 "线性表 - 模仿QQ音乐播放器.c" -o player
 
 ---
 
-## 树 - 模仿抖音评论系统
+## 作业2-树结构应用（模仿抖音评论系统）
 
 ### 功能一览
 
@@ -89,7 +89,7 @@ gcc -Wall -Wextra -std=c99 "线性表 - 模仿QQ音乐播放器.c" -o player
 **Windows（已装 MinGW-w64）**
 
 ```bat
-cd 树 - 模仿抖音评论系统
+cd 作业2-树结构应用
 build.bat
 run_demo.bat
 ```
@@ -97,8 +97,8 @@ run_demo.bat
 **Linux / macOS**
 
 ```bash
-cd 树 - 模仿抖音评论系统
-gcc -Wall -Wextra -std=c99 "树 - 模仿抖音评论系统.c" -o comments
+cd 作业2-树结构应用
+gcc -Wall -Wextra -std=c99 "作业2-树结构应用.c" -o comments
 ./comments
 ```
 
